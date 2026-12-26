@@ -20,10 +20,11 @@ jobs:
     outputs:
       deb_name: ${{ steps.pkg.outputs.deb_name }}
       rocknix_sha: ${{ steps.clone.outputs.sha }}
-    env:
-      PROJECT: Qualcomm
+      env:
+      PROJECT: ROCKNIX
       DEVICE: SM8550
       ARCH: aarch64
+
 
     steps:
       - name: Free Runner Disk Space
